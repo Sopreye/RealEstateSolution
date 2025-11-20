@@ -1,0 +1,104 @@
+@rootUrl = http://localhost:5268
+
+GET {{rootUrl}}/api/property
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/property/01997b70-7d69-7a33-9111-bc93d4e94741
+Accept: application/json
+
+###
+POST {{rootUrl}}/api/property
+Content-Type: application/json
+
+{
+  "Title": "4 Bedroom Duplex",
+  "Description": "Luxury duplex with modern amenities",
+  "PriceNgn": 120000000,
+  "PropertyType": "House",
+  "Status": "For Sale",
+  "Bedrooms": 4,
+  "Bathrooms": 3,
+  "LandSizeSqm": 500,
+  "City": "Port Harcourt",
+  "State": "Rivers",
+  "Latitude": 4.824167,
+  "Longitude": 7.033611,
+  "HasRoadAccess": true,
+  "HasWater": true,
+  "HasElectricity": true,
+  "IsApproved": true,
+  "OwnerId": "c3d89f1f-5b4a-4c88-9b15-2e6b04f7f5aa"
+}
+
+###
+PUT {{rootUrl}}/api/property/01997b70-7d69-7a33-9111-bc93d4e94741
+Content-Type: application/json
+
+{
+  "Title": "Modern Apartment - Updated",
+  "Description": "Updated description with new details",
+  "PriceNgn": 26000000,
+  "PropertyType": "Apartment",
+  "Status": "For Sale",
+  "Bedrooms": 3,
+  "Bathrooms": 2,
+  "LandSizeSqm": 120,
+  "City": "Lagos",
+  "State": "Lagos",
+  "Latitude": 6.5244,
+  "Longitude": 3.3792,
+  "HasRoadAccess": true,
+  "HasWater": true,
+  "HasElectricity": true,
+  "IsApproved": true,
+  "OwnerId": "owner123"
+}
+
+###
+DELETE {{rootUrl}}/api/properties/1
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/properties?state=Rivers&propertyType=House
+Accept: application/json
+
+### Register a new user
+POST {{rootUrl}}/api/users/register
+Content-Type: application/json
+
+{
+  "email": "user3@example.com",
+  "password": "Asdflkjh74!"
+}
+
+###
+POST {{rootUrl}}/api/users/create-role
+Content-Type: application/json
+
+{
+  "roleName": "User"
+}
+
+###
+POST {{rootUrl}}/api/users/assign-role
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoidXNlcjFAZXhhbXBsZS5jb20iLCJqdGkiOiJmYzRlYmE5MC1kYzcxLTRlZWQtODRhYi1iNDA4MGFmNzdlYzIiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiIsImV4cCI6MTc1Nzc4MzgzMSwiaXNzIjoiUmVhbEVzdGF0ZUFQSSIsImF1ZCI6IlJlYWxFc3RhdGVBUElVc2VycyJ9.pEUOUjaLbl0GrCoJYm5zU_PcjECmQCNzHj8UqPObBaU
+Content-Type: application/json
+{
+  "email": "user3@example.com",
+  "role": "Admin"
+}
+
+###
+POST {{rootUrl}}/api/users/login
+Content-Type: application/json
+
+{
+  "email": "user3@example.com",
+  "password": "Asdflkjh74!"
+}
+
+###
+GET {{rootUrl}}/api/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoidXNlcjNAZXhhbXBsZS5jb20iLCJqdGkiOiI2MWExM2ZjNi0wOTgwLTRhNWUtYTBlMy0wOGM1NTM5NzczZGYiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOlsiQWRtaW4iLCJBZ2VudCJdLCJleHAiOjE3NTg3MjYyNzIsImlzcyI6IlJlYWxFc3RhdGVBUEkiLCJhdWQiOiJSZWFsRXN0YXRlQVBJVXNlcnMifQ.mCK3jM0lborAwDl95TzbaiLpVFxy_qmiSKhLeepZ8dM
+Accept: application/json
