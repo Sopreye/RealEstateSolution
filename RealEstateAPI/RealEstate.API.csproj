@@ -29,7 +29,7 @@
     <PackageReference Include="Swashbuckle.AspNetCore.Filters" Version="9.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="9.0.4" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="9.0.4" />
-	<ProjectReference Include="..\RealEsatate.Domain\RealEstate.Domain.csproj" />
+	<ProjectReference Include="..\RealEstate.Domain\RealEstate.Domain.csproj" />
 	<ProjectReference Include="..\RealEstate.Application\RealEstate.Application.csproj" />
 	<ProjectReference Include="..\RealEstate.Infrastructure\RealEstate.Infrastructure.csproj" />
   </ItemGroup>

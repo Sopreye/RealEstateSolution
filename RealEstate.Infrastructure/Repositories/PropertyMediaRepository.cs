@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using RealEsatate.Application.Interfaces;
+using RealEstate.Application.Interfaces;
 using RealEstate.Domain.Entities;
 using RealEstate.Infrastructure.Data;
 

@@ -1,7 +1,7 @@
 ﻿using RealEstate.Application.Interfaces;
 using RealEstate.Domain.Entities;
 
-namespace RealEsatate.Application.Interfaces
+namespace RealEstate.Application.Interfaces
 {
     public interface IPropertyMediaRepository : IRepository<PropertyMedia>
     {

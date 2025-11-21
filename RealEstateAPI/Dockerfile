@@ -13,7 +13,7 @@ FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
 COPY ["RealEstateAPI/RealEstate.API.csproj", "RealEstateAPI/"]
-COPY ["RealEsatate.Domain/RealEstate.Domain.csproj", "RealEsatate.Domain/"]
+COPY ["RealEstate.Domain/RealEstate.Domain.csproj", "RealEstate.Domain/"]
 COPY ["RealEstate.Application/RealEstate.Application.csproj", "RealEstate.Application/"]
 COPY ["RealEstate.Infrastructure/RealEstate.Infrastructure.csproj", "RealEstate.Infrastructure/"]
 RUN dotnet restore "./RealEstateAPI/RealEstate.API.csproj"

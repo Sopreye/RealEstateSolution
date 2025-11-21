@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using RealEatate.Domain.Entities;
-using RealEsatate.Application.Interfaces;
+using RealEstate.Application.Interfaces;
 using RealEstate.Infrastructure.Data;
 using System;
 using System.Collections.Generic;
