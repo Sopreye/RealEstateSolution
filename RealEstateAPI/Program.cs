@@ -5,7 +5,6 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.FileProviders;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
-using RealEsatate.Application.Interfaces;
 using RealEstate.Application.Interfaces;
 using RealEstate.Application.Interfaces.PropertyRepoType;
 using RealEstate.Application.Interfaces.PropertyServiceType;
@@ -16,6 +15,7 @@ using RealEstate.Domain.Entities;
 using RealEstate.Infrastructure.Data;
 using RealEstate.Infrastructure.Repositories;
 using RealEstate.Infrastructure.Repositories.Property;
+using RealEstate.Infrastructure.Services;
 using Swashbuckle.AspNetCore.Filters;
 using System.Text;
 using System.Text.Json.Serialization;
@@ -106,6 +106,15 @@ builder.Services.AddDbContext<RealEstateDbContext>(options =>
 builder.Services.Configure<SmtpSettings>(
     builder.Configuration.GetSection("SmtpSettings"));
 
+builder.Services.Configure<OpenAISettings>(
+    builder.Configuration.GetSection("OpenAISettings"));
+
+builder.Services.AddSingleton<OpenAI.OpenAIClient>(sp =>
+{
+    var settings = sp.GetRequiredService<Microsoft.Extensions.Options.IOptions<OpenAISettings>>().Value;
+    return new OpenAI.OpenAIClient(settings.ApiKey);
+});
+
 //var smtpSection = builder.Configuration.GetSection("SmtpSettings").Get<SmtpSettings>();
 
 //Console.WriteLine("SMTP Loaded:");
@@ -132,6 +141,8 @@ builder.Services.AddScoped<IPropertyDocumentService, PropertyDocumentService>();
 
 builder.Services.AddTransient<IEmailSender, EmailSender>();
 builder.Services.AddScoped<IEmailSender, EmailSender>();
+
+builder.Services.AddScoped<IChatService, ChatService>();
 
 
 builder.Services.AddAutoMapper(cfg => { }, typeof(PropertyProfile).Assembly);

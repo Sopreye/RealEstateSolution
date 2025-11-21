@@ -2,7 +2,7 @@
 using RealEstate.Domain.Common;
 using RealEstate.Domain.Entities;
 
-namespace RealEsatate.Application.Interfaces;
+namespace RealEstate.Application.Interfaces;
 
 public interface IPropertyRepository : IRepository<BaseProperty>
 {

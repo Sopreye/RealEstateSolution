@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using RealEatate.Domain.Entities;
-using RealEsatate.Application.Interfaces;
+using RealEstate.Application.Interfaces;
 using RealEstate.Application.DTOs.PropertyDocument;
 using RealEstate.Application.Interfaces;
 

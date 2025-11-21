@@ -1,5 +1,5 @@
 ﻿//using AutoMapper;
-//using RealEsatate.Application.Interfaces;
+//using RealEstate.Application.Interfaces;
 //using RealEstate.Application.DTOs.Property;
 //using RealEstate.Application.Interfaces;
 //using RealEstate.Domain.Entities;

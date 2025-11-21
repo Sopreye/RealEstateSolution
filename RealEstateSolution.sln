@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealEstate.API", "RealEstateAPI\RealEstate.API.csproj", "{FCB4CD0A-9ECF-4CD0-86FB-27B3B2660F4F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealEstate.Domain", "RealEsatate.Domain\RealEstate.Domain.csproj", "{3882F36E-DAE9-4CE7-BF02-C122C8D7F71A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealEstate.Domain", "RealEstate.Domain\RealEstate.Domain.csproj", "{3882F36E-DAE9-4CE7-BF02-C122C8D7F71A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealEstate.Application", "RealEstate.Application\RealEstate.Application.csproj", "{773DEDEC-9642-4B4B-B185-E63F29DA1522}"
 EndProject
